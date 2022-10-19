@@ -23,7 +23,7 @@
 
 
 **Response**
-```json
+```
 {
     id : 3,
     username : “user1”,
