@@ -7,6 +7,8 @@
 | Members | Descriptions |
 |--|--|
 | **POST** /api/member/signup | [회원가입](#회원가입-post-apimembersignup) | 
+| **POST** /api/member/login | [로그인](#로그인-post-apimemberlogin) | 
+| **POST** /api/auth/member/logout | [로그아웃](#로그아웃-post-apiauthmemberlogout) | 
 
 ### 회원가입 POST /api/member/signup
 - 프론트에서 이메일, 비밀번호, 이름을 보내줍니다.
